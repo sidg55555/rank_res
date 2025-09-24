@@ -1,0 +1,21 @@
+# UI
+streamlit
+
+# Groq API client
+groq
+
+# PDF/DOCX text extraction
+pdfplumber
+python-docx
+
+# NLP / preprocessing
+numpy
+pandas
+scikit-learn
+regex
+
+# Optional: Vector search (for large-scale embeddings)
+faiss-cpu
+
+# Environment management (optional)
+python-dotenv
