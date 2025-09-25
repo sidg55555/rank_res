@@ -1,16 +1,20 @@
-# config.py
 import os
 
-# Base project directory
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# Uploads and outputs directories
+# Paths
 UPLOAD_DIR = os.path.join(BASE_DIR, "data", "uploads")
 OUTPUT_DIR = os.path.join(BASE_DIR, "outputs")
 
-# Ensure directories exist
-os.makedirs(UPLOAD_DIR, exist_ok=True)
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+# Safe directory creation
+if not os.path.exists(UPLOAD_DIR):
+    os.makedirs(UPLOAD_DIR)
+    print(f"Created upload directory: {UPLOAD_DIR}")
+else:
+    print(f"Upload directory already exists: {UPLOAD_DIR}")
 
-# Groq API Key (replace with your key or load from env variable)
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "your_groq_api_key_here")
+if not os.path.exists(OUTPUT_DIR):
+    os.makedirs(OUTPUT_DIR)
+    print(f"Created output directory: {OUTPUT_DIR}")
+else:
+    print(f"Output directory already exists: {OUTPUT_DIR}")

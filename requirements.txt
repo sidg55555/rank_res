@@ -1,21 +1,25 @@
 # UI
 streamlit
 
-# Groq API client
-groq
+#for embeddings
+transformers
+torch
 
 # PDF/DOCX text extraction
 pdfplumber
 python-docx
+docx2txt
 
-# NLP / preprocessing
+
+# processing
 numpy
 pandas
 scikit-learn
 regex
 
-# Optional: Vector search (for large-scale embeddings)
-faiss-cpu
+#summary generation:
+groq
 
-# Environment management (optional)
+# Environment management
 python-dotenv
+

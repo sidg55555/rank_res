@@ -1,0 +1,64 @@
+SIDHARTH GOEL
+AI SYSYEMS ENGINEER
+BTECH-IIT DELHI(2025)
+PROFILE
+I am interested in the domain of artificial intelligence and developing
+solutions requiring engineering artificial intelligence technologies. I take
+CONTACT
+a research oriented approach and develop solutions catering to the
+particular problem at hand. I have completed various computer science
++91 9876903063
+courses from IIT Delhi and have an in depth knowledge of software
+development and related processes.
+sidharthgoel55555@yahoo.com
+PROJECTS
+Chandigarh, India
+Under professor Manoj M(IIT Delhi) 2025-PRESENT
+Discrete choice models research for transport choice analysis
+www.linkedin.com/in/sidha
+experiment with various neural net architectures on transport choice
+rth-goel-78b327242
+data in pytorch
+added a custom layer at the end of the network for utility
+EDUCATION
+interpretation
+implemented custom backpropagation for the additionally added
+ICSE 2019- 97.2% layer
+Job recommender system 2025
+Built a job recommender system where the user uploads his resume
+CBSE 2021- 90% and an AI system fetches jobs from using web scraping from other
+websites
+summarizes the key highlights of the resume, the pitfalls and gives
+suggestions based upon it.
+IIT DELHI (2021 - 2025) uses steamlit for frontend, pymupdf for pdf parsing and groq llm
+Bachelor of Technology technologies
+GPA: 6.5/10 Deep learning disease classification 2025
+Built an end to end deep learning pipeline where the app fetches
+SKILLS datasets from the internet, validates the data, trains the model and
+then validates
+uses tensorflow for the deep learning model training and dataset split
+Python, Javascript, c++
+uses flask as the backend technology
+AI Systems engineering
+setup additional files to make the project deployment ready with
+Deep Learning docker file
+Natural Language processing Medical Knowledge Q&A System Using RAG 2025
+Indexed medical research papers, clinical guidelines, and patient
+Transformers, LLM’s, RAG,
+FAQs into
+Agentic systems a vector database for fast retrieval.
+Pytorch, numpy, pandas, Combined retrieval with a generative model to provide detailed,
+contextually relevant medical answers.
+huggingface, langgraph
+Built a FastAPI backend for serving queries in real-time with low
+latency.
+LANGUAGES
+CERTIFICATIONS
+English (Fluent) Neural Networks and Deep Improving Deep Neural Networks:
+hindi(Fluent) learning Hyperparameter Tuning, Regularization
+and Optimization
+Punjabi (fluent) https:/ /coursera.org/shar
+https:/ /coursera.org/shar
+e/9c2fcd49a0d0abf0e0a
+e/9c2fcd49a0d0abf0e0a
+18e35cb3e0451 18e35cb3e0451

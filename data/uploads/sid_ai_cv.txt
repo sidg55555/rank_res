@@ -1,0 +1,56 @@
+SIDHARTH GOEL
+AI SYSTEMS ENGINEER
+PROFILE
+I am interested in the domain of artificial intelligence and developing solutions
+CONTACT
+requiring engineering artificial intelligence technologies. I take a research
+oriented approach and develop solutions catering to the particular problem at
++91 9876903063
+hand. I have completed various computer science courses from IIT Delhi and
+have an in depth knowledge of software development and related processes.
+sidharthgoel55555@gmail.com
+PROJECTS
+Chandigarh, India
+Under professor Manoj M(IIT Delhi) 2025 - PRESENT
+www.linkedin.com/in/sidha
+Discrete choice models research for transport choice analysis
+rth-goel-78b327242
+experiment with various neural net architectures on transport choice
+data in pytorch
+ACADEMIC
+added a custom layer at the end of the network for utility
+RECORD interpretation
+implemented custom backpropagation for the additionally added
+layer
+ICSE 2019- 97.2%
+Scrapkart 2025 -
+AI Tech consultant
+CBSE 2021- 90% suggested just the right tech stack for the computer vision based task
+of analysing iron scrap and predicting its composition and volume
+IIT DELHI 2021 - 2025 implemented central inference for fast inference computational
+analysis and a smooth user experience
+Bachelor of Technology
+researched the cutting edge architectures and models for the task
+GPA: 6.5/10
+Customer Churn Prediction Using Machine Learning 2025
+SKILLS
+Conducted exploratory data analysis and feature selection to identify
+key churn indicators and then used a decision tree.
+Python, Javascript, c++ Optimized model performance with hyperparameter tuning using Grid
+AI Systems engineering Search.
+Deep Learning Medical Knowledge Q&A System Using RAG
+Natural Language processing Indexed medical research papers, clinical guidelines, and patient FAQs into
+a vector database for fast retrieval.
+Transformers, LLM’s, RAG,
+Combined retrieval with a generative model to provide detailed,
+Agentic systems contextually relevant medical answers.
+Pytorch, numpy, pandas, Built a FastAPI backend for serving queries in real-time with low latency.
+huggingface, langgraph
+LANGUAGES CERTIFICATIONS
+Neural Networks and Deep Improving Deep Neural Networks:
+English (Fluent)
+hindi(Fluent) learning Hyperparameter Tuning, Regularization
+Punjabi (fluent) and Optimization
+https://coursera.org/shar https://coursera.org/shar
+e/9c2fcd49a0d0abf0e0a e/9c2fcd49a0d0abf0e0a
+18e35cb3e0451 18e35cb3e0451

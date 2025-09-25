@@ -22,11 +22,11 @@ list_of_files = [
     "services/__init__.py",
     "services/resume_ranker.py",
     "services/jd_parser.py",
+    "services/summary_generator.py",
     
     # Data folders
     "data/uploads/",        # Gitkeep to ensure folder exists
-    "data/sample_resumes/",
-    "data/job_descriptions/",
+ 
     
     # Outputs folders
     "outputs/",
